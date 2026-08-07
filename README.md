@@ -1,7 +1,7 @@
 ## hi guyd im still izzy and i dont know how to github, 
 
 <!--
-**sinfulribbons/sinfulribbons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+What does any of this mean im
 
 Here are some ideas to get you started:
 

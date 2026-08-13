@@ -9,3 +9,5 @@ ummmm okay i. Am gonna put things about me now becasue i dont know what else to 
 
 okay i really REALLY liek maretu ok
 i like to. Draw i think 
+
+whydoesnt this show up im
